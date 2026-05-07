@@ -1,0 +1,22 @@
+RAPPORT SYNTHETIQUE - SYSTEME DE GESTION DES AUDITOIRES
+
+Projet : Système de Gestion des Auditoires et des Horaires.
+
+Fonctionnalités :
+1. Ajout dynamique des salles.
+2. Ajout dynamique des cours.
+3. Suppression des salles.
+4. Suppression des cours.
+5. Affectation manuelle d'un cours avec choix du jour, du créneau et de la salle.
+6. Vérification des contraintes : salle disponible, groupe disponible, capacité suffisante.
+7. Génération automatique du planning.
+8. Retrait d'une affectation.
+9. Détection des conflits.
+10. Rapport d'occupation des salles.
+11. Stockage des données en fichiers JSON.
+12. Interface dashboard sombre et or avec icônes SVG intégrées.
+
+Pour la photo de la bande supérieure :
+- placer une image dans le dossier image ;
+- la renommer hero.jpg.
+13. Page de connexion sécurisée avec mot de passe, code de vérification 2FA et validation simulée par lecteur d’empreinte digitale.

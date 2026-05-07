@@ -1,0 +1,26 @@
+[
+    {
+        "id": "L3-SEC",
+        "libelle": "Sécurité Informatique",
+        "promotion": "L3",
+        "effectif": 35
+    },
+    {
+        "id": "L3-GL",
+        "libelle": "Ingénierie Logicielle",
+        "promotion": "L3",
+        "effectif": 40
+    },
+    {
+        "id": "L4-DS",
+        "libelle": "Data Sciences",
+        "promotion": "L4",
+        "effectif": 30
+    },
+    {
+        "id": "L4-SE",
+        "libelle": "Systèmes Embarqués",
+        "promotion": "L4",
+        "effectif": 25
+    }
+]

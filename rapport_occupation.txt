@@ -1,0 +1,6 @@
+AUD-L1 | Occupés : 3 | Libres : 7 | Taux : 30%
+AUD-L2 | Occupés : 2 | Libres : 8 | Taux : 20%
+AUD-L3 | Occupés : 2 | Libres : 8 | Taux : 20%
+AUD-L4 | Occupés : 2 | Libres : 8 | Taux : 20%
+SALLE-MACH | Occupés : 0 | Libres : 10 | Taux : 0%
+SALLE-MGT | Occupés : 0 | Libres : 10 | Taux : 0%

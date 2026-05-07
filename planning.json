@@ -1,0 +1,101 @@
+[
+    {
+        "jour": "Lundi",
+        "debut": "08:00",
+        "fin": "12:00",
+        "id_salle": "AUD-L1",
+        "code_cours": "CL-L1",
+        "intitule_cours": "Circuits Logiques",
+        "id_groupe": "L1",
+        "effectif": 160,
+        "mode": "auto"
+    },
+    {
+        "jour": "Lundi",
+        "debut": "13:00",
+        "fin": "17:00",
+        "id_salle": "AUD-L1",
+        "code_cours": "ALGO-L1",
+        "intitule_cours": "Algorithmique",
+        "id_groupe": "L1",
+        "effectif": 160,
+        "mode": "auto"
+    },
+    {
+        "jour": "Lundi",
+        "debut": "08:00",
+        "fin": "12:00",
+        "id_salle": "AUD-L2",
+        "code_cours": "WEB-L2",
+        "intitule_cours": "Programmation Web PHP",
+        "id_groupe": "L2",
+        "effectif": 130,
+        "mode": "auto"
+    },
+    {
+        "jour": "Lundi",
+        "debut": "13:00",
+        "fin": "17:00",
+        "id_salle": "AUD-L2",
+        "code_cours": "BD-L2",
+        "intitule_cours": "Bases de données",
+        "id_groupe": "L2",
+        "effectif": 130,
+        "mode": "auto"
+    },
+    {
+        "jour": "Lundi",
+        "debut": "08:00",
+        "fin": "12:00",
+        "id_salle": "AUD-L3",
+        "code_cours": "RES-L3",
+        "intitule_cours": "Réseaux Informatiques",
+        "id_groupe": "L3",
+        "effectif": 95,
+        "mode": "auto"
+    },
+    {
+        "jour": "Lundi",
+        "debut": "08:00",
+        "fin": "12:00",
+        "id_salle": "AUD-L4",
+        "code_cours": "SECU-L3",
+        "intitule_cours": "Sécurité des systèmes",
+        "id_groupe": "L3-SEC",
+        "effectif": 35,
+        "mode": "auto"
+    },
+    {
+        "jour": "Lundi",
+        "debut": "13:00",
+        "fin": "17:00",
+        "id_salle": "AUD-L3",
+        "code_cours": "DATA-L4",
+        "intitule_cours": "Data Mining",
+        "id_groupe": "L4-DS",
+        "effectif": 30,
+        "mode": "auto"
+    },
+    {
+        "jour": "Lundi",
+        "debut": "13:00",
+        "fin": "17:00",
+        "id_salle": "AUD-L4",
+        "code_cours": "EMB-L4",
+        "intitule_cours": "Systèmes Embarqués",
+        "id_groupe": "L4-SE",
+        "effectif": 25,
+        "mode": "auto"
+    },
+    {
+        "jour": "Mercredi",
+        "debut": "08:00",
+        "fin": "12:00",
+        "id_salle": "AUD-L1",
+        "code_cours": "CL-L1",
+        "intitule_cours": "Circuits Logiques",
+        "id_groupe": "L1",
+        "effectif": 160,
+        "mode": "manuel"
+    }
+]

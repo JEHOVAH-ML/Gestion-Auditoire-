@@ -1,0 +1,32 @@
+[
+    {
+        "id": "AUD-L1",
+        "designation": "Auditoire principal - Licence 1",
+        "capacite": 180
+    },
+    {
+        "id": "AUD-L2",
+        "designation": "Auditoire principal - Licence 2",
+        "capacite": 150
+    },
+    {
+        "id": "AUD-L3",
+        "designation": "Auditoire principal - Licence 3",
+        "capacite": 120
+    },
+    {
+        "id": "AUD-L4",
+        "designation": "Auditoire principal - Licence 4",
+        "capacite": 100
+    },
+    {
+        "id": "SALLE-MACH",
+        "designation": "Salle de machines",
+        "capacite": 60
+    },
+    {
+        "id": "SALLE-MGT",
+        "designation": "Salle de management et marketing",
+        "capacite": 80
+    }
+]

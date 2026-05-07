@@ -1,0 +1,72 @@
+[
+    {
+        "id": "CL-L1",
+        "intitule": "Circuits Logiques",
+        "volume": 4,
+        "type": "tronc",
+        "groupe": "L1"
+    },
+    {
+        "id": "ALGO-L1",
+        "intitule": "Algorithmique",
+        "volume": 4,
+        "type": "tronc",
+        "groupe": "L1"
+    },
+    {
+        "id": "WEB-L2",
+        "intitule": "Programmation Web PHP",
+        "volume": 4,
+        "type": "tronc",
+        "groupe": "L2"
+    },
+    {
+        "id": "BD-L2",
+        "intitule": "Bases de données",
+        "volume": 4,
+        "type": "tronc",
+        "groupe": "L2"
+    },
+    {
+        "id": "RES-L3",
+        "intitule": "Réseaux Informatiques",
+        "volume": 4,
+        "type": "tronc",
+        "groupe": "L3"
+    },
+    {
+        "id": "SECU-L3",
+        "intitule": "Sécurité des systèmes",
+        "volume": 4,
+        "type": "option",
+        "groupe": "L3-SEC"
+    },
+    {
+        "id": "GENIE-L3",
+        "intitule": "Génie logiciel avancé",
+        "volume": 4,
+        "type": "option",
+        "groupe": "L3-GL"
+    },
+    {
+        "id": "OS-L4",
+        "intitule": "Systèmes d'exploitation",
+        "volume": 4,
+        "type": "tronc",
+        "groupe": "L4"
+    },
+    {
+        "id": "DATA-L4",
+        "intitule": "Data Mining",
+        "volume": 4,
+        "type": "option",
+        "groupe": "L4-DS"
+    },
+    {
+        "id": "EMB-L4",
+        "intitule": "Systèmes Embarqués",
+        "volume": 4,
+        "type": "option",
+        "groupe": "L4-SE"
+    }
+]
